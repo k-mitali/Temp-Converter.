@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature Converter</title> 
+    <link rel="stylesheet" href="tempconv.css">
+</head>
+<body>  
+    <div id = fullcard>  
+        <div class = leftside> 
+    <h2> Enter Temperature </h2> 
+<span>
+    <p><b> Degree </b></p> 
+    <input type="number" placeholder="0" id="degree" >
+    <select id="tempin"> 
+    <option value="Celsius">&#8451</option> 
+    <option value="Kelvin">&#8490</option>
+    <option value="Faherenheit">&#8457</option></select>  
+    </span> 
+
+    <p><b> Convert in </b></p>  
+   <select id="convto"> 
+    <option value="Celsius">&#8451</option> 
+    <option value="Kelvin">&#8490</option>    <option value="Faherenheit">&#8457</option>
+   </select>
+ 
+    <br> 
+    <button id="conversion"> &nbsp;&nbsp;Convert &nbsp;&nbsp;&#8594 &nbsp;</button>  
+    </div> 
+    <div class=" rightside">  
+        <div id="result">Result</div>
+    </div>
+    </div>
+    <script src="tempconv.js"></script>
+</body>
+</html>

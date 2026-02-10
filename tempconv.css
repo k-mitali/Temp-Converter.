@@ -1,0 +1,51 @@
+
+#fullcard{  
+    /* display: flex;  */
+    justify-content: center;
+    align-items: center;
+    display: flex; 
+    border: solid;
+    border-radius: 5px; 
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border: 3px solid rgb(63, 131, 146);
+}
+.leftside{ 
+     margin: 20px;
+}
+.rightside{   
+     background-color: rgb(63, 131, 146);  
+     align-items: center;
+     justify-content: center; 
+     display: flex;
+     height: 100%;
+     border-radius: 0px;  
+     border: 2px solid rgb(63, 131, 146);
+
+}  
+h2{ 
+    color: rgb(63, 131, 146);
+} 
+p { 
+    color: rgb(63, 131, 146);
+} 
+button{  
+    margin: 20px;
+    background-color: rgb(63, 131, 146); 
+    color: white;  
+    border: none;
+    border-radius: 20px; 
+    height: 30px;
+}  
+#convto{
+    border: 2px solid gray; 
+    border-radius: 2px; 
+    width: 200px;
+}
+input{ 
+    border-radius: 2px;
+    border: solid 1px gray;
+}
+
+
+ 
